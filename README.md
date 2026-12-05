@@ -189,7 +189,8 @@ Customer-Behaviour-Profiling-Micro-Segmentation/
 │
 ├── notebooks/
 │   └── Apex-1_Outline.ipynb
-│   └── Apex-1.ipynb
+│   └── Apex-1.Progess.ipynb
+    └── Apex-1.Final.ipynb
 │   
 ├── pdfs/
 │   └── Apex-1_Outline.pdf
@@ -220,7 +221,7 @@ jupyter notebook
 Open:
 
 ```text
-Apex-1.ipynb
+Apex-1_Final_Notebook.ipynb
 ```
 
 and execute all cells.
