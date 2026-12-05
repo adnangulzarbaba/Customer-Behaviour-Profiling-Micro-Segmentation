@@ -189,12 +189,13 @@ Customer-Behaviour-Profiling-Micro-Segmentation/
 │
 ├── notebooks/
 │   └── Apex-1_Outline.ipynb
-│   └── Apex-1.Progess.ipynb
-    └── Apex-1.Final.ipynb
+│   └── Apex-1_Progess.ipynb
+    └── Apex-1_Final.ipynb
 │   
 ├── pdfs/
 │   └── Apex-1_Outline.pdf
-│   └── Apex-1.pdf
+│   └── Apex-1_Progress.pdf
+    └── Apex-1_Final.pdf
 │
 └── README.md
 ```
